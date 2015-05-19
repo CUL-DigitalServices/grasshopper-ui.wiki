@@ -14,6 +14,10 @@ A tenant user is a user that, by default, has no control over any of the configu
 > Note that creating a user through the following 3 routes should not be done when authentication through Shibboleth is enabled as users will end up with a local account.
 
 ##### Through global administration
+Log in to the global administration UI and navigate to `Users` using the left hand navigation.
+
+###### App user
+Create an app user by opening up the `tenant - app` panel and filling in the new user fields at the bottom of the list. If you do not see these fields, local accounts might be disabled for the app. Navigate to `Configuration`, open up the `tenant - app` panel and enable local account creation.
 ![Creating a user through the global administration](https://raw.githubusercontent.com/wiki/CUL-DigitalServices/grasshopper-ui/img/global-admin-create-user.png)
 
 ##### Through tenant administration
