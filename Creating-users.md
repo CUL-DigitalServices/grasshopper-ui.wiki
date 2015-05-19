@@ -27,3 +27,6 @@ Create an app user by opening up the `tenant - app` panel and filling in the new
 > Creating a user through the tenant UI is currently not supported.
 
 ##### Through Swagger
+Log in as an administrator on the tenant app and navigate to `/doc` in the browser. Go to `Users` and open up the section to `POST` to `\users` (it is conveniently labeled as `Create a new user with a local authentication strategy`). Fill in the fields and press `Try it out!`.
+
+![Creating a user through Swagger](https://raw.githubusercontent.com/wiki/CUL-DigitalServices/grasshopper-ui/img/swagger-create-user.png)
