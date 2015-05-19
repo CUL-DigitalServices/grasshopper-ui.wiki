@@ -20,6 +20,7 @@ Log in to the global administration UI and navigate to `Users` using the left ha
 Create an app user by opening up the `tenant - app` panel and filling in the new user fields at the bottom of the list.
 
 > Note: If you do not see these fields, local accounts might be disabled for the app. Navigate to `Configuration`, open up the `tenant - app` panel and enable local account creation.
+
 ![Creating a user through the global administration](https://raw.githubusercontent.com/wiki/CUL-DigitalServices/grasshopper-ui/img/global-admin-create-user.png)
 
 ##### Through tenant administration
