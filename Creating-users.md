@@ -24,5 +24,6 @@ Create an app user by opening up the `tenant - app` panel and filling in the new
 > Note: If you do not see these fields, local accounts might be disabled for the app. Navigate to `Configuration`, open up the `tenant - app` panel and enable local account creation.
 
 ##### Through tenant administration
+> Creating a user through the tenant UI is currently not supported.
 
 ##### Through Swagger
