@@ -1,4 +1,4 @@
-# Concept - Tenants
+# Tenants
 
 Tenants are a software concept used by Timetable to contain applications. Typically, a tenant will be created by a global administrator during setup of the Timetable for an institution. Having the concept of tenants allow multiple institutions to share the same physical infrastructure but keep data separate.
 

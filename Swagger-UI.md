@@ -1,1 +1,1 @@
-# Concepts - Swagger UI
+# Swagger UI

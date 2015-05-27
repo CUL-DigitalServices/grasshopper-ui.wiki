@@ -1,4 +1,4 @@
-# Concept - Users
+# Users
 
 A user account is requird to be able to compose a personal calendar. Anonymous users can browse the published timetables but won't be able to create or export a calendar. User accounts are created either by tenant or global administrators or by a user logging in through Shibboleth.
 
