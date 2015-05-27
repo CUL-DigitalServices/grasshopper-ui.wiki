@@ -13,3 +13,5 @@ An application administrator can edit all parts in the tripos and manage the app
 
 ## Global administrator
 A global administrator has permissions to edit all tenants and their applications, configuration and users. These user accounts are separate, local authentication accounts.
+
+![User listing](https://raw.githubusercontent.com/wiki/CUL-DigitalServices/grasshopper-ui/img/concept-users.png)
