@@ -1,6 +1,6 @@
 * [Grasshopper Wiki](https://github.com/CUL-DigitalServices/grasshopper-ui/wiki/Grasshopper-Wiki)
- * Concepts
-  * [Tenants](https://github.com/CUL-DigitalServices/grasshopper-ui/wiki/Tenants)
+  * Concepts
+    * [Tenants](https://github.com/CUL-DigitalServices/grasshopper-ui/wiki/Tenants)
   * [Applications](https://github.com/CUL-DigitalServices/grasshopper-ui/wiki/Applications)
   * [Users](https://github.com/CUL-DigitalServices/grasshopper-ui/wiki/Users)
   * [Configuration](https://github.com/CUL-DigitalServices/grasshopper-ui/wiki/Configuration)
