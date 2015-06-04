@@ -5,6 +5,8 @@
     * [Users](https://github.com/CUL-DigitalServices/grasshopper-ui/wiki/Users)
     * [Configuration](https://github.com/CUL-DigitalServices/grasshopper-ui/wiki/Configuration)
     * [Swagger UI](https://github.com/CUL-DigitalServices/grasshopper-ui/wiki/Swagger-UI)
+  * Information
+    * [Browser Support](https://github.com/CUL-DigitalServices/grasshopper-ui/wiki/Browser-support)
     * [Timetable 'good-to-know' information](https://github.com/CUL-DigitalServices/grasshopper-ui/wiki/Timetable-good-to-know-info)
   * DIY
     * [Creating users](https://github.com/CUL-DigitalServices/grasshopper-ui/wiki/Creating-users)
