@@ -1,4 +1,6 @@
 # Timetable 'Good to know'
+## Default passwords
+To log in to the global administration interface you can use the default account with username `administrator` and password `administrator`. This should be changed before going into production.
 
 ## Timezones
 The Timetable UI will always show times in the `Europe/London` timezone to avoid confusion with timezone settings on a user's computer. This includes the calendar and events but also batch edit for administrators.
